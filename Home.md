@@ -19,7 +19,7 @@ The main features of our GreenC5:
 7. **GreenC5 Simulator:** this project is the implementation of our GreenC5 simulator to allow users to interact with the GreenC5 in different use-case scenarios and settings. The project also contains code examples of how the GreenC5 is used and the implementations of Watts Up? and Intel Power Gadget based power profilers. 
 
 ### Authors and Contributors
-Junya Michanan (@michanaj), Computer Science Department, University of Denver, Colorado, USA.
+Junya Michanan (@michanaj), Rinku Dewri & Matthew J. Rutherford, Computer Science Department, University of Denver, Colorado, USA.
 
 More information please read our research paper(s):
 
