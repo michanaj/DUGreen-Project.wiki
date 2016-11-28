@@ -23,6 +23,7 @@ Junya Michanan, Rinku Dewri & Matthew J. Rutherford, Computer Science Department
 
 More information please read our research paper(s):
 
-1. [Predicting data structures for energy efficient computing](http://dx.doi.org/10.1109/IGCC.2015.7393698), IGSC 2015.
+1. [GreenC5: An adaptive, energy-aware collection for green software development](http://dx.doi.org/10.1016/j.suscom.2016.11.004), Elsevier
+2. [Predicting data structures for energy efficient computing](http://dx.doi.org/10.1109/IGCC.2015.7393698), IGSC 2015.
 
 
