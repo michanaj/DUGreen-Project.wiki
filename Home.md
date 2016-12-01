@@ -1,5 +1,5 @@
 ![CRMA](https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/CRMA_Badge.jpg/330px-CRMA_Badge.jpg)![DU](http://www.du.edu/marcomm/assets/images/UniversityOfDenver-Signature.jpg)
-### Welcome to DUGreen Project Pages.
+### Welcome to DUGreen Project page.
 
 GreenC5 is a prototype of an adaptive and energy-aware version of the traditional [C5 Generic Collection](https://www.itu.dk/research/c5/)—A well-known comprehensive and open-source data structure library for .NET programming.
 
